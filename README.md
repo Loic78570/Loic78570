@@ -1,6 +1,7 @@
 - 👋 Hi, I’m @Loic78570, IT & Security Engineer @ CybelAngel & VP Tech & Digital @ Life Up (non-profit org)
-- 👀 I’m interested in computer science, video games and AI. I'm always looking of ways to do better and perform best in a time when AI evolves every three months.
-- 🌱 I graduated from CY Tech (ex-EISTI), cybersecurity promotion 2023, salutatorian.
+- 👀 I’m interested in computer science and video games. I'm always looking of ways to do better and perform best in my fields.
+- I am an AI enthousiast, trying to perform better in a time when AI evolves every three months and using the most of it.
+- 🌱 I graduated from CY Tech (ex-EISTI), cybersecurity promotion 2023, salutatorian (2nd best of cybersecurity promotion).
 - 💞️ I’m looking to collaborate on some projects, but I mainly develop for my company and for my non-profit org.
 - 📫 You can reach me by my email on my github profile. Feel free to use my GPG key.
 
